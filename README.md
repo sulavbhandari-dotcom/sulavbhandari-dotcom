@@ -3,11 +3,6 @@
 Working professional, building toward **AI systems** — currently strengthening my foundations in programming, data structures & algorithms, and systems thinking.
 
 
-
-<details>
-<summary>🛠️ Tech I'm working with</summary>
-<br>
-
 ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)

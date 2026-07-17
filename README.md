@@ -2,20 +2,7 @@
 
 Working professional, building toward **AI systems** — currently strengthening my foundations in programming, data structures & algorithms, and systems thinking.
 
-- 🔭 Currently learning: C, Data Structures & Algorithms, and the fundamentals that underpin AI/ML systems
-- 🌱 Long-term focus: building and understanding AI systems — from the ground up, not just the surface-level APIs
-- 💡 Approach: treating this as an engineering discipline — solid fundamentals first, then scaling up to applied systems
-- 📫 Open to connecting with others on a similar path
 
----
-
-### Currently building / practicing
-<!-- Replace these with links to your actual repos as they mature -->
-- 🧮 DSA practice — sharpening core problem-solving
-- 🔤 C fundamentals — low-level systems understanding
-- 🤖 *(Coming soon)* — first AI systems project
-
----
 
 <details>
 <summary>🛠️ Tech I'm working with</summary>
